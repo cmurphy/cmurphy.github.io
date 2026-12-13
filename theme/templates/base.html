@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ DEFAULT_LANG }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+  <link href="https://maxcdn.bootstrapcdn.com/bootswatch/3.3.7/yeti/bootstrap.min.css" rel="stylesheet">
+  <link href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/gazlene.css" rel="stylesheet">
+  <link href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/pygments.css" rel="stylesheet">
+  <link href="{{ SITEURL }}/favicon.ico" rel="icon">
+</head>
+<body>
+  <header id="banner">
+    <img alt="" src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/images/portland-edited.jpg" width="2046" height="612">
+    <a href="{{ SITEURL }}/">{{ SITETITLE }}</a>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer id="contentinfo">
+    Copyright &copy; 2016-2022 {{ AUTHOR }}
+    <br>
+    <a href="https://zim.fandom.com/wiki/Dark_Harvest_(Transcript)">In the Zone</a>
+  </footer>
+</body>
+</html>

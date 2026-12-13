@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title|striptags|e }} | {{ SITETITLE }}{% endblock %}
+{% block content %}
+  <article>
+    <h1 class="entry-title">{{ article.title }}</h1>
+    {{ article.content }}
+    <footer>
+      <time datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
+      {% if article.modified %}
+        Updated <time datetime="{{ article.modified.isoformat() }}">{{ article.locale_modified }}</time>
+      {% endif %}
+    </footer>
+  </article>
+{% endblock %}
